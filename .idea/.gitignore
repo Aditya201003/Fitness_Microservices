@@ -12,3 +12,11 @@
 /.idea
 *.iml
 logs
+# Ignore build output
+**/target/
+**/build/
+**/*.class
+
+# IntelliJ
+/.idea/
+*.iml
